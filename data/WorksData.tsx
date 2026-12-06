@@ -127,7 +127,7 @@ export const otherProjects: ProjectData[] = [
 	{
 		title: "BixSync",
 		description: "A file synchronization system that syncs a folder across devices connected to the same local network. It's a great way to share files between devices quickly.",
-		projectUrl: "https://github.com/BIGBEASTISHANK/BixSync",
+		projectUrl: "https://bixsync.vercel.app",
 		featured: true,
 	},
     // Dumbotron AI
