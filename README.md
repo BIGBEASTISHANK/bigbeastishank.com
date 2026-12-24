@@ -7,17 +7,6 @@ The site is built with performance, animations, and scalability in mind while ke
 
 ---
 
-## Tech Stack
-<p align="left">
-  <img src="https://simpleskill.icons.workers.dev/svg?i=next.js,mongodb,tailwindcss,mailtrap" height="40" />
-  &nbsp;
-  <img src="./public/img/motion.svg" height="40" />
-  &nbsp;
-  <img src="./public/img/giscus.svg" height="40" />
-</p>
-
----
-
 ## Features
 
 Modern UI with smooth animations using Framer Motion
