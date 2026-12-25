@@ -126,16 +126,26 @@ export const otherProjects: ProjectData[] = [
 	// BixSync
 	{
 		title: "BixSync",
-		description: "A file synchronization system that syncs a folder across devices connected to the same local network. It's a great way to share files between devices quickly.",
+		description:
+			"A file synchronization system that syncs a folder across devices connected to the same local network. It's a great way to share files between devices quickly.",
 		projectUrl: "https://bixsync.vercel.app",
 		featured: true,
 	},
-    // Dumbotron AI
-    {
-        title: "Dumbotron Artificial Unintelligence",
-        description: "A small Transformer-based large language model built from scratch using PyTorch to explore the internal architecture and core components of LLMs.",
-        projectUrl: "https://github.com/BIGBEASTISHANK/DumbotronArtificialUnintelligence",
-    },
+	// RdBrot
+	{
+		title: "RdBrot",
+		description:
+			"A general-purpose Discord bot built in Rust using Serenity, Tokio, and colorized, featuring slash (/) commands, themed embeds feedback, and modular command registration.",
+		projectUrl: "https://github.com/BIGBEASTISHANK/RdBrot",
+		featured: true,
+	},
+	// Dumbotron AI
+	{
+		title: "Dumbotron Artificial Unintelligence",
+		description:
+			"A small Transformer-based large language model built from scratch using PyTorch to explore the internal architecture and core components of LLMs.",
+		projectUrl: "https://github.com/BIGBEASTISHANK/DumbotronArtificialUnintelligence",
+	},
 	// SignifyAI
 	{
 		title: "SignifyAI",
